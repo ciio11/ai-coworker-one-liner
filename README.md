@@ -11,7 +11,7 @@ Sprint. The line is 102 characters, inside the 1-120 gate.
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 ---
